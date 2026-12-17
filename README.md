@@ -48,7 +48,7 @@ Student-Performance-Prediction/
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/<your-username>/Student-Performance-Prediction.git
+   git clone https://github.com/shashank624/Student-Performance-Prediction.git
    cd Student-Performance-Prediction
    ```
 
